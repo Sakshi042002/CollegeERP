@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\adminhome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\adminhome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|c:\\users\\sakshi\\desktop\\new folder\\aimsrerp\\aimsrerp\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\controllers\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\controllers\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\classfees.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\classfees.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\classfees.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\classfees.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\adminmst.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\adminmst.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\adminhome.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\adminhome.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\adminhome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\adminhome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\addclass.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\addclass.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\admin\\addclass.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\admin\\addclass.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\aimsrerp\\content\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1675F020-3954-4A16-92E7-43A1C0C53A8D}|AimsrERP\\AimsrERP.csproj|solutionrelative:aimsrerp\\content\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sakshi\\source\\repos\\AimsrERP\\AimsrERP\\Models\\CommonFn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "styles.css",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Content\\styles.css",
+              "RelativeDocumentMoniker": "AimsrERP\\Content\\styles.css",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Content\\styles.css",
+              "RelativeToolTip": "AimsrERP\\Content\\styles.css",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-22T10:09:01.228Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AimsrERP\\Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwCQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T15:25:39.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClassFees.aspx",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\ClassFees.aspx",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\ClassFees.aspx",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\ClassFees.aspx",
+              "RelativeToolTip": "AimsrERP\\Admin\\ClassFees.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-24T16:28:40.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Login.aspx",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\Login.aspx",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Login.aspx",
+              "RelativeToolTip": "AimsrERP\\Admin\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-25T14:42:00.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminHome.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AdminHome.aspx.cs",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\AdminHome.aspx.cs",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AdminHome.aspx.cs",
+              "RelativeToolTip": "AimsrERP\\Admin\\AdminHome.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T15:18:32.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\Controllers\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "AimsrERP\\Admin\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T15:26:44.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Controllers\\Controller.cs",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\Controllers\\Controller.cs",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Controllers\\Controller.cs",
+              "RelativeToolTip": "AimsrERP\\Admin\\Controllers\\Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T15:28:07.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminMst.Master",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AdminMst.Master",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\AdminMst.Master",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AdminMst.Master",
+              "RelativeToolTip": "AimsrERP\\Admin\\AdminMst.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-22T10:02:56.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\Login.aspx.cs",
+              "RelativeToolTip": "AimsrERP\\Admin\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T14:42:14.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminHome.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AdminHome.aspx.designer.cs",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\AdminHome.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AdminHome.aspx.designer.cs",
+              "RelativeToolTip": "AimsrERP\\Admin\\AdminHome.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T15:18:35.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClassFees.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\ClassFees.aspx.cs",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\ClassFees.aspx.cs",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\ClassFees.aspx.cs",
+              "RelativeToolTip": "AimsrERP\\Admin\\ClassFees.aspx.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwC4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T16:43:03.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddClass.aspx",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AddClass.aspx",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\AddClass.aspx",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AddClass.aspx",
+              "RelativeToolTip": "AimsrERP\\Admin\\AddClass.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-24T13:18:39.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CommonFn.cs",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\source\\repos\\AimsrERP\\AimsrERP\\Models\\CommonFn.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\AimsrERP\\AimsrERP\\Models\\CommonFn.cs",
+              "ToolTip": "C:\\Users\\Sakshi\\source\\repos\\AimsrERP\\AimsrERP\\Models\\CommonFn.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\AimsrERP\\AimsrERP\\Models\\CommonFn.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:54:19.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminHome.aspx",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AdminHome.aspx",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\AdminHome.aspx",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AdminHome.aspx",
+              "RelativeToolTip": "AimsrERP\\Admin\\AdminHome.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-03-22T10:13:32.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddClass.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AddClass.aspx.cs",
+              "RelativeDocumentMoniker": "AimsrERP\\Admin\\AddClass.aspx.cs",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Admin\\AddClass.aspx.cs",
+              "RelativeToolTip": "AimsrERP\\Admin\\AddClass.aspx.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAADYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T13:31:24.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Web.config",
+              "RelativeDocumentMoniker": "AimsrERP\\Web.config",
+              "ToolTip": "C:\\Users\\Sakshi\\Desktop\\New folder\\AimsrERP\\AimsrERP\\Web.config",
+              "RelativeToolTip": "AimsrERP\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-03-24T04:43:53.968Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
